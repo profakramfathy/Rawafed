@@ -3,12 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>المنصة الأكاديمية | الأستاذ الدكتور أكرم فتحى مصطفى</title>
-  <meta name="description" content="بوابة رقمية أكاديمية للأستاذ الدكتور أكرم فتحى مصطفى: منصات التقييم الإلكتروني، الاختبارات الشفوية، وقياس الأثر التعليمي." />
+  <title>روافد RAWAFED | الأستاذ الدكتور / أكرم فتحى مصطفى</title>
+  <meta name="description" content="روافد RAWAFED — SMART ECOSYSTEM: منظومة رقمية متكاملة تجمع أدوات التقويم والتقييم والتحليل والمعرفة في بيئة واحدة." />
   <meta name="theme-color" content="#041219" />
-  <meta property="og:title" content="المنصة الأكاديمية | أ.د. أكرم فتحى مصطفى" />
+  <meta property="og:title" content="روافد RAWAFED | الأستاذ الدكتور / أكرم فتحى مصطفى" />
+  <meta property="og:description" content="منصات متعددة.. رؤية واحدة. منظومة رقمية متكاملة تجمع أدوات التقويم والتقييم والتحليل والمعرفة في بيئة واحدة." />
   <meta property="og:type" content="website" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"المنصة الأكاديمية","author":{"@type":"Person","name":"أكرم فتحى مصطفى","jobTitle":"أستاذ تكنولوجيا التعليم","affiliation":"جامعة قنا"}}</script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "روافد RAWAFED",
+      "alternateName": "SMART ECOSYSTEM",
+      "description": "منظومة رقمية متكاملة تجمع أدوات التقويم والتقييم والتحليل والمعرفة في بيئة واحدة.",
+      "author": {
+        "@type": "Person",
+        "name": "أكرم فتحى مصطفى",
+        "jobTitle": "أستاذ تكنولوجيا التعليم",
+        "affiliation": "جامعة قنا"
+      }
+    }
+  </script>
   <!-- Fonts: Cairo & Tajawal -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -152,7 +167,16 @@
       background: #10b981;
       animation: pulse-ring 1.8s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
     }
-  
+
+    @keyframes orbit-slow {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .logo-orbit {
+      transform-origin: 32px 32px;
+      animation: orbit-slow 24s linear infinite;
+    }
+
     html { scroll-behavior: smooth; }
     :focus-visible { outline: 2px solid #2dd4bf; outline-offset: 2px; border-radius: 8px; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
@@ -171,16 +195,33 @@
   <!-- Main Content Wrapper -->
   <div class="relative z-10 min-h-screen flex flex-col">
 
-    <!-- Navbar -->
+    <!-- Navbar (Simplified - Brand Mark moved to Footer) -->
     <header class="sticky top-0 z-40 border-b border-[var(--border-color)] bg-[var(--bg-card)] backdrop-blur-xl">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
         <a href="https://profakram-cv.vercel.app/" target="_blank" rel="noopener" class="flex items-center gap-3 group">
-          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-turquoise-500 to-petrol-800 border border-gold-500/40 flex items-center justify-center shadow-lg shadow-turquoise-500/20 group-hover:scale-105 transition">
-            <i data-lucide="graduation-cap" class="w-6 h-6 text-gold-400"></i>
+          <!-- Expressive RAWAFED Inline Emblem (Multiple Tributaries -> One Vision) -->
+          <div class="relative w-11 h-11 rounded-2xl bg-gradient-to-br from-[#20c9a6] via-[#0ea591] to-[#086d68] flex items-center justify-center shadow-lg shadow-turquoise-500/25 ring-1 ring-gold-400/50 group-hover:scale-105 group-hover:ring-turquoise-300 transition duration-300 shrink-0">
+            <svg viewBox="0 0 48 48" class="w-7 h-7" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="أيقونة روافد">
+              <!-- Converging tributaries (multi-platform streams) -->
+              <path d="M9 14C17 14 19 21 24 24" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" />
+              <path d="M39 14C31 14 29 21 24 24" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" />
+              <path d="M11 35C18 33 21 28 24 24" stroke="#fde68a" stroke-width="2.4" stroke-linecap="round" />
+              <path d="M37 35C30 33 27 28 24 24" stroke="#fde68a" stroke-width="2.4" stroke-linecap="round" />
+              <!-- Unified ascending beam (one vision & insight) -->
+              <path d="M24 24V9" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round" />
+              <path d="M19.5 13.5L24 8.5L28.5 13.5" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              <!-- Confluence core -->
+              <circle cx="24" cy="24" r="4.2" fill="#041219" stroke="#ffffff" stroke-width="2.2" />
+              <circle cx="24" cy="24" r="1.8" fill="#fbbf24" />
+            </svg>
           </div>
-          <div class="hidden sm:block">
-            <div class="font-bold text-sm md:text-base group-hover:text-turquoise-400 transition" data-i18n="nav_title">المنصة الأكاديمية</div>
-            <div class="text-xs text-[var(--text-muted)]" data-i18n="nav_sub">أ.د. أكرم فتحى مصطفى</div>
+          <div>
+            <div class="font-extrabold text-sm md:text-base flex items-center gap-2 group-hover:text-turquoise-400 transition" data-i18n="nav_title">
+              روافد RAWAFED
+            </div>
+            <div class="text-xs text-[var(--text-muted)] flex items-center gap-1" data-i18n="nav_sub">
+              الأستاذ الدكتور / أكرم فتحى مصطفى
+            </div>
           </div>
         </a>
 
@@ -211,36 +252,43 @@
       <div class="max-w-4xl mx-auto">
         <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-turquoise-500/30 bg-turquoise-500/10 text-turquoise-600 dark:text-turquoise-400 text-xs font-bold mb-6">
           <span class="relative w-2 h-2 rounded-full bg-emerald-500 status-dot"></span>
-          <span data-i18n="hero_badge">بوابة رقمية أكاديمية متكاملة</span>
+          <i data-lucide="git-merge" class="w-3.5 h-3.5 text-gold-400"></i>
+          <span data-i18n="hero_badge">منصات متعددة.. رؤية واحدة.</span>
         </div>
 
-        <h1 class="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight mb-4 gradient-text leading-tight" data-i18n="hero_title">
-          المنصة الأكاديمية
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight mb-2 gradient-text leading-tight flex items-center justify-center gap-3" data-i18n="hero_title">
+          روافد RAWAFED
         </h1>
+
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-gold-500/10 border border-gold-500/25 text-gold-600 dark:text-gold-400 text-xs font-extrabold tracking-widest uppercase mb-5">
+          <i data-lucide="cpu" class="w-3.5 h-3.5"></i>
+          <span data-i18n="ecosystem_tag">SMART ECOSYSTEM</span>
+        </div>
 
         <div class="mb-2">
           <a href="https://profakram-cv.vercel.app/" target="_blank" rel="noopener"
              class="inline-flex items-center gap-2 text-xl md:text-2xl font-bold text-gold-600 dark:text-gold-400 hover:text-turquoise-500 dark:hover:text-turquoise-400 transition group">
+            <i data-lucide="graduation-cap" class="w-5 h-5 text-turquoise-400"></i>
             <span data-i18n="prof_name">الأستاذ الدكتور / أكرم فتحى مصطفى</span>
             <i data-lucide="external-link" class="w-4 h-4 opacity-70 group-hover:translate-x-[-2px] group-hover:-translate-y-0.5 transition"></i>
           </a>
         </div>
 
-        <p class="text-sm md:text-base text-[var(--text-muted)] font-medium mb-6" data-i18n="prof_role">
+        <p class="text-sm md:text-base text-[var(--text-muted)] font-medium mb-6 flex items-center justify-center gap-2" data-i18n="prof_role">
           أستاذ تكنولوجيا التعليم - كلية التربية النوعية - جامعة قنا
         </p>
 
         <p class="max-w-2xl mx-auto text-base md:text-lg leading-relaxed text-[var(--text-primary)]/90 mb-10" data-i18n="hero_desc">
-          تجربة معرفية تتكامل فيها رحلة متكاملة تجمع بين التعليم الذكي، والتقويم الاحترافي.
+          منظومة رقمية متكاملة تجمع أدوات التقويم والتقييم والتحليل والمعرفة في بيئة واحدة.
         </p>
 
         <div class="flex flex-wrap items-center justify-center gap-4">
           <a href="#platforms" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-2xl bg-gradient-to-r from-turquoise-500 to-turquoise-600 hover:from-turquoise-400 hover:to-turquoise-500 text-petrol-950 font-extrabold shadow-lg shadow-turquoise-500/25 transition hover:-translate-y-0.5">
-            <i data-lucide="layout-grid" class="w-5 h-5"></i>
-            <span data-i18n="hero_cta">المنصات الأكاديمية</span>
+            <i data-lucide="layers" class="w-5 h-5"></i>
+            <span data-i18n="hero_cta">استكشف الروافد</span>
           </a>
           <a href="https://profakram-cv.vercel.app/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-2xl border border-gold-500/40 bg-gold-500/10 hover:bg-gold-500/20 text-gold-600 dark:text-gold-400 font-bold transition">
-            <i data-lucide="user-check" class="w-5 h-5"></i>
+            <i data-lucide="award" class="w-5 h-5"></i>
             <span data-i18n="hero_cv">مؤسس المنصة</span>
           </a>
         </div>
@@ -252,7 +300,10 @@
       <div class="max-w-6xl mx-auto">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
           <div>
-            <h2 class="text-2xl md:text-3xl font-black mb-2" data-i18n="platforms_title">المنصات الأكاديمية</h2>
+            <h2 class="text-2xl md:text-3xl font-black mb-2 flex items-center gap-2.5">
+              <i data-lucide="waypoints" class="w-7 h-7 text-turquoise-400"></i>
+              <span data-i18n="platforms_title">روافد المنظومة</span>
+            </h2>
             <p class="text-sm text-[var(--text-muted)]" data-i18n="platforms_sub">أربع بوابات رقمية مستقلة تعمل بتكامل لدعم العملية التعليمية والبحثية</p>
           </div>
 
@@ -260,7 +311,7 @@
           <div class="flex flex-wrap items-center gap-3">
             <div class="relative">
               <i data-lucide="search" class="w-4 h-4 absolute top-1/2 -translate-y-1/2 right-3 text-[var(--text-muted)]"></i>
-              <input id="search-input" type="text" placeholder="ابحث عن منصة..." data-i18n-placeholder="search_placeholder"
+              <input id="search-input" type="text" placeholder="ابحث عن رافد..." data-i18n-placeholder="search_placeholder"
                 class="w-48 sm:w-60 pr-9 pl-3 py-2 rounded-xl border border-[var(--border-color)] bg-[var(--bg-card)] text-sm focus:outline-none focus:border-turquoise-400 transition" />
             </div>
             <div class="flex items-center p-1 rounded-xl border border-[var(--border-color)] bg-[var(--bg-card)]">
@@ -289,7 +340,7 @@
           <button id="timeline-toggle" class="w-full flex items-center justify-between text-right gap-4">
             <div>
               <h2 class="text-xl md:text-2xl font-black flex items-center gap-2">
-                <i data-lucide="award" class="w-6 h-6 text-gold-400"></i>
+                <i data-lucide="trophy" class="w-6 h-6 text-gold-400"></i>
                 <span data-i18n="timeline_title">محطات وإنجازات وأوسمة</span>
               </h2>
               <p class="text-xs md:text-sm text-[var(--text-muted)] mt-1" data-i18n="timeline_sub">اضغط لاستعراض أبرز الجوائز الدولية والمحلية في المسيرة الأكاديمية</p>
@@ -328,17 +379,60 @@
       </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="border-t border-[var(--border-color)] bg-[var(--bg-card)] py-8 px-4 text-center text-sm">
-      <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-        <div>
-          © <span id="year"></span>
-          <a href="https://profakram-cv.vercel.app/" target="_blank" rel="noopener" class="font-bold text-turquoise-500 hover:text-gold-400 transition" data-i18n="prof_name">
-            الأستاذ الدكتور / أكرم فتحى مصطفى
-          </a>
-        </div>
-        <div class="text-xs text-[var(--text-muted)]" data-i18n="prof_role">
-          أستاذ تكنولوجيا التعليم - كلية التربية النوعية - جامعة قنا
+    <!-- Footer with Expressive Creative RAWAFED Emblem -->
+    <footer class="border-t border-[var(--border-color)] bg-[var(--bg-card)] pt-12 pb-8 px-4 text-center text-sm">
+      <div class="max-w-6xl mx-auto flex flex-col items-center gap-6">
+        <!-- Creative RAWAFED App-Tile Icon (Inspired by reference tile, distinct tributaries & prism emblem) -->
+        <a href="https://profakram-cv.vercel.app/" target="_blank" rel="noopener" class="group flex flex-col items-center gap-3">
+          <div class="relative w-24 h-24 rounded-[28px] bg-gradient-to-br from-[#20c9a6] via-[#0ea591] to-[#086d68] flex items-center justify-center shadow-[0_18px_38px_-10px_rgba(16,185,129,0.5)] ring-1 ring-white/25 group-hover:scale-105 group-hover:shadow-[0_22px_48px_-8px_rgba(212,175,55,0.42)] transition duration-300">
+            <!-- Subtle gold corner badge accent -->
+            <span class="absolute -top-1.5 -left-1.5 w-6 h-6 rounded-full bg-gradient-to-br from-amber-300 to-gold-500 border-2 border-petrol-950 flex items-center justify-center shadow-md">
+              <svg viewBox="0 0 16 16" class="w-3.5 h-3.5 text-petrol-950" fill="none">
+                <path d="M8 2.5L9.7 6.1L13.6 6.6L10.8 9.3L11.5 13.2L8 11.3L4.5 13.2L5.2 9.3L2.4 6.6L6.3 6.1L8 2.5Z" fill="currentColor"/>
+              </svg>
+            </span>
+
+            <svg viewBox="0 0 96 96" class="w-16 h-16 drop-shadow-[0_4px_10px_rgba(4,18,25,0.32)]" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="شعار روافد RAWAFED">
+              <defs>
+                <linearGradient id="rw-tile-white" x1="20" y1="14" x2="76" y2="82" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#ffffff" />
+                  <stop offset="100%" stop-color="#e6fffb" />
+                </linearGradient>
+                <linearGradient id="rw-tile-gold" x1="24" y1="74" x2="74" y2="24" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#fbbf24" />
+                  <stop offset="100%" stop-color="#fef3c7" />
+                </linearGradient>
+              </defs>
+              <!-- Bold rounded crest / confluence container (distinct from plain shield) -->
+              <path d="M48 14C61 14 72 20 75 26V50C75 68 62 79 48 84C34 79 21 68 21 50V26C24 20 35 14 48 14Z"
+                    stroke="url(#rw-tile-white)" stroke-width="6.5" stroke-linejoin="round" fill="#041219" fill-opacity="0.16" />
+              <!-- 3 Converging Tributary Arcs + Central Rising Stem (RAWAFED) -->
+              <path d="M32 35C39 36 44 43 48 53" stroke="url(#rw-tile-white)" stroke-width="5.2" stroke-linecap="round" />
+              <path d="M64 35C57 36 52 43 48 53" stroke="url(#rw-tile-white)" stroke-width="5.2" stroke-linecap="round" />
+              <path d="M48 67V31" stroke="url(#rw-tile-gold)" stroke-width="5.4" stroke-linecap="round" />
+              <path d="M40 39L48 30L56 39" stroke="url(#rw-tile-gold)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+              <!-- Source/Confluence Dots -->
+              <circle cx="32" cy="35" r="3.4" fill="#ffffff" />
+              <circle cx="64" cy="35" r="3.4" fill="#ffffff" />
+            </svg>
+          </div>
+          <div>
+            <div class="font-black text-lg tracking-wide gradient-text" data-i18n="nav_title">روافد RAWAFED</div>
+            <div class="text-[11px] font-bold tracking-widest text-gold-500/90 uppercase" data-i18n="ecosystem_tag">SMART ECOSYSTEM</div>
+          </div>
+        </a>
+
+        <div class="w-full pt-6 border-t border-[var(--border-color)] flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="flex items-center gap-2">
+            <i data-lucide="sparkles" class="w-4 h-4 text-gold-400"></i>
+            <span>© <span id="year"></span> روافد RAWAFED —</span>
+            <a href="https://profakram-cv.vercel.app/" target="_blank" rel="noopener" class="font-bold text-turquoise-500 hover:text-gold-400 transition" data-i18n="prof_name">
+              الأستاذ الدكتور / أكرم فتحى مصطفى
+            </a>
+          </div>
+          <div class="text-xs text-[var(--text-muted)]" data-i18n="prof_role">
+            أستاذ تكنولوجيا التعليم - كلية التربية النوعية - جامعة قنا
+          </div>
         </div>
       </div>
     </footer>
@@ -349,12 +443,12 @@
     <div id="guide-panel" class="hidden mb-3 w-72 glass-card rounded-2xl p-4 shadow-2xl border border-turquoise-500/30">
       <div class="flex items-center justify-between mb-3">
         <span class="font-bold text-sm flex items-center gap-1.5 text-turquoise-400">
-          <i data-lucide="sparkles" class="w-4 h-4"></i>
+          <i data-lucide="compass" class="w-4 h-4"></i>
           <span data-i18n="guide_title">مساعد التوجيه الذكي</span>
         </span>
         <button id="guide-close" class="text-[var(--text-muted)] hover:text-white"><i data-lucide="x" class="w-4 h-4"></i></button>
       </div>
-      <p class="text-xs text-[var(--text-muted)] mb-3" data-i18n="guide_q">كيف يمكنني توجيهك اليوم؟</p>
+      <p class="text-xs text-[var(--text-muted)] mb-3" data-i18n="guide_q">ما دورك؟ سأرشدك للرافد الأنسب</p>
       <div id="guide-body" class="space-y-2 text-xs font-semibold"></div>
     </div>
     <button id="guide-toggle" aria-label="Smart Guide" class="w-14 h-14 rounded-full bg-gradient-to-br from-turquoise-500 to-petrol-800 border border-gold-400/50 text-white shadow-xl shadow-turquoise-500/30 flex items-center justify-center hover:scale-105 transition" title="Smart Guide">
@@ -454,50 +548,60 @@
 
     const i18n = {
       ar: {
-        nav_title: 'المنصة الأكاديمية', nav_sub: 'أ.د. أكرم فتحى مصطفى',
-        search_short: 'بحث سريع', search_placeholder: 'ابحث عن منصة...',
-        hero_badge: 'بوابة رقمية أكاديمية متكاملة', hero_title: 'المنصة الأكاديمية',
+        nav_title: 'روافد RAWAFED',
+        nav_sub: 'الأستاذ الدكتور / أكرم فتحى مصطفى',
+        ecosystem_tag: 'SMART ECOSYSTEM',
+        search_short: 'بحث سريع',
+        search_placeholder: 'ابحث عن رافد...',
+        hero_badge: 'منصات متعددة.. رؤية واحدة.',
+        hero_title: 'روافد RAWAFED',
         prof_name: 'الأستاذ الدكتور / أكرم فتحى مصطفى',
         prof_role: 'أستاذ تكنولوجيا التعليم - كلية التربية النوعية - جامعة قنا',
-        hero_desc: 'تجربة معرفية تتكامل فيها رحلة متكاملة تجمع بين التعليم الذكي، والتقويم الاحترافي.',
-        hero_cta: 'المنصات الأكاديمية', hero_cv: 'مؤسس المنصة',
-        stat_papers: 'بحثاً علمياً محكماً', stat_books: 'كتاباً ومقرراً إلكترونياً',
-        stat_platforms: 'منصات رقمية متكاملة', stat_awards: 'جوائز دولية ومحلية',
-        platforms_title: 'المنصات الأكاديمية', platforms_sub: 'أربع بوابات رقمية مستقلة تعمل بتكامل لدعم العملية التعليمية والبحثية',
-        timeline_title: 'محطات وإنجازات وأوسمة', timeline_sub: 'اضغط لاستعراض أبرز الجوائز الدولية والمحلية في المسيرة الأكاديمية',
+        hero_desc: 'منظومة رقمية متكاملة تجمع أدوات التقويم والتقييم والتحليل والمعرفة في بيئة واحدة.',
+        hero_cta: 'استكشف الروافد',
+        hero_cv: 'مؤسس المنصة',
+        platforms_title: 'روافد المنظومة',
+        platforms_sub: 'أربع بوابات رقمية مستقلة تعمل بتكامل لدعم العملية التعليمية والبحثية',
+        timeline_title: 'محطات وإنجازات وأوسمة',
+        timeline_sub: 'اضغط لاستعراض أبرز الجوائز الدولية والمحلية في المسيرة الأكاديمية',
         tl_2024: 'جائزة التفوق العلمي — جامعة قنا',
         tl_2023: 'جائزة أفضل عمل جماعي — جامعة جنوب الوادي',
         tl_2020: 'جائزة خليفة التربوية في البحوث التربوية على مستوى الوطن العربي',
         tl_2016: 'جائزة أفضل مؤلف كتاب — وجائزة تحقيق أعلى الجوائز الدولية وتأسيس منصة KAUx بجامعة الملك عبدالعزيز',
         tl_2014: 'جائزة الشيخ حمدان بن راشد آل مكتوم للأداء التعليمي المتميز (أفضل بحث تربوي عربي)',
-        guide_title: 'مساعد التوجيه الذكي', guide_q: 'كيف يمكنني توجيهك اليوم؟',
-        guide_1: '🎯 أريد دخول اختبار إلكتروني (تقييم)', guide_2: '🎙️ أريد تسجيل إجابة صوتية (شفوى)',
-        guide_3: '📊 أريد قياس أثر مقرر (قياس الأثر)', guide_4: '📚 أريد الاطلاع على الأبحاث (مؤسس المنصة)',
-        btn_enter: 'دخول المنصة', btn_copy: 'نسخ الرابط', all: 'الكل', copied: 'تم نسخ الرابط بنجاح!',
-        online: 'متاحة الآن'
+        guide_title: 'مساعد التوجيه الذكي',
+        btn_enter: 'دخول المنصة',
+        btn_copy: 'نسخ الرابط',
+        all: 'الكل',
+        copied: 'تم نسخ الرابط بنجاح!'
       },
       en: {
-        nav_title: 'Academic Platform', nav_sub: 'Prof. Akram Fathy Mostafa',
-        search_short: 'Quick Search', search_placeholder: 'Search platforms...',
-        hero_badge: 'Integrated Digital Academic Portal', hero_title: 'Academic Platform',
+        nav_title: 'RAWAFED',
+        nav_sub: 'Prof. Dr. Akram Fathy Mostafa',
+        ecosystem_tag: 'SMART ECOSYSTEM',
+        search_short: 'Quick Search',
+        search_placeholder: 'Search platforms...',
+        hero_badge: 'Multiple Platforms.. One Vision.',
+        hero_title: 'RAWAFED',
         prof_name: 'Prof. Dr. Akram Fathy Mostafa',
         prof_role: 'Professor of Educational Technology - Faculty of Specific Education - Qena University',
-        hero_desc: 'A cognitive experience combining smart learning and professional assessment in one integrated journey.',
-        hero_cta: 'Academic Platforms', hero_cv: 'Platform Founder',
-        stat_papers: 'Peer-Reviewed Papers', stat_books: 'Books & E-Courses',
-        stat_platforms: 'Integrated Platforms', stat_awards: 'International & Local Awards',
-        platforms_title: 'Academic Platforms', platforms_sub: 'Four independent digital portals working harmoniously for education & research',
-        timeline_title: 'Milestones & Awards', timeline_sub: 'Click to explore key international and local awards',
+        hero_desc: 'An integrated digital ecosystem bringing together assessment, evaluation, analysis, and knowledge tools in one environment.',
+        hero_cta: 'Explore RAWAFED',
+        hero_cv: 'Platform Founder',
+        platforms_title: 'Ecosystem Platforms',
+        platforms_sub: 'Four independent digital portals working harmoniously for education & research',
+        timeline_title: 'Milestones & Awards',
+        timeline_sub: 'Click to explore key international and local awards',
         tl_2024: 'Scientific Excellence Award — Qena University',
         tl_2023: 'Best Teamwork Award — South Valley University',
         tl_2020: 'Khalifa Award for Education in Educational Research (Arab World)',
         tl_2016: 'Best Book Author Award & Highest International Awards — Founder of KAUx at KAU',
         tl_2014: 'Sheikh Hamdan Bin Rashid Al Maktoum Award (Best Educational Research in Arab World)',
-        guide_title: 'Smart Guide Assistant', guide_q: 'Where would you like to go today?',
-        guide_1: '🎯 Take an e-exam (TAQYEEM)', guide_2: '🎙️ Record oral answer (SHAFAWI)',
-        guide_3: '📊 Measure course impact (Impact)', guide_4: '📚 View research & CV (Founder)',
-        btn_enter: 'Open Platform', btn_copy: 'Copy Link', all: 'All', copied: 'Link copied to clipboard!',
-        online: 'Online'
+        guide_title: 'Smart Guide Assistant',
+        btn_enter: 'Open Platform',
+        btn_copy: 'Copy Link',
+        all: 'All',
+        copied: 'Link copied to clipboard!'
       }
     };
 
@@ -540,9 +644,13 @@
         return matchFilter && matchSearch;
       });
 
-      if (!filtered.length) { container.innerHTML = '<p class="text-center text-[var(--text-muted)] py-10">' + t('empty') + '</p>'; return; }
+      if (!filtered.length) {
+        container.innerHTML = '<p class="text-center text-[var(--text-muted)] py-10">' + t('empty') + '</p>';
+        return;
+      }
       container.innerHTML = [...filtered].sort((a, b) => favs.includes(b.id) - favs.includes(a.id)).map(p => {
         const isGrid = currentView === 'grid';
+        const isVisited = visited.includes(p.id);
         return `
         <article class="glass-card spotlight-card rounded-3xl p-6 flex ${isGrid ? 'flex-col justify-between' : 'flex-col md:flex-row md:items-center justify-between'} gap-6" onmousemove="handleSpotlight(event, this)">
           <div class="flex ${isGrid ? 'flex-col' : 'flex-col sm:flex-row sm:items-center'} gap-5 relative z-10 flex-1">
@@ -557,6 +665,7 @@
                 <span class="hidden sm:inline font-mono text-xs font-bold text-gold-500">${p.id}</span>
                 <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-turquoise-500/15 text-turquoise-600 dark:text-turquoise-400 border border-turquoise-500/20">${p.cat[currentLang]}</span>
                 <span data-status="${p.id}" class="inline-flex items-center gap-1.5 text-[11px] font-semibold">${statusHTML(p.id)}</span>
+                ${isVisited ? `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/15 text-emerald-400"><i data-lucide="check" class="w-3 h-3"></i>${currentLang === 'ar' ? 'تمت الزيارة' : 'Visited'}</span>` : ''}
               </div>
               <h3 class="text-xl font-black mb-1.5">${p.title[currentLang]}</h3>
               <p class="text-sm text-[var(--text-muted)] leading-relaxed">${p.desc[currentLang]}</p>
@@ -587,21 +696,11 @@
       el.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
     }
 
-    function copyText(text) {
-      navigator.clipboard.writeText(text).then(() => {
-        const toast = document.getElementById('toast');
-        document.getElementById('toast-msg').textContent = i18n[currentLang].copied;
-        toast.classList.remove('hidden');
-        toast.classList.add('flex');
-        setTimeout(() => { toast.classList.add('hidden'); toast.classList.remove('flex'); }, 2200);
-      });
-    }
-
     function openQR(id) {
-      const p = platformsData.find(x => x.id === id), title = p.title[currentLang], url = p.url;
-      document.getElementById('qr-title').textContent = title;
-      document.getElementById('qr-url').textContent = url;
-      document.getElementById('qr-img').src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(url)}`;
+      const p = platformsData.find(x => x.id === id);
+      document.getElementById('qr-title').textContent = p.title[currentLang];
+      document.getElementById('qr-url').textContent = p.url;
+      document.getElementById('qr-img').src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(p.url)}`;
       const modal = document.getElementById('qr-modal');
       modal.classList.remove('hidden');
       modal.classList.add('flex');
@@ -668,21 +767,7 @@
       document.getElementById('guide-panel').classList.add('hidden');
     };
 
-    // Command Palette
-    function renderCmd(q = '') {
-      const res = document.getElementById('cmd-results');
-      const items = platformsData.filter(p => p.title[currentLang].toLowerCase().includes(q.toLowerCase()));
-      res.innerHTML = items.map(p => `
-        <a href="${p.url}" target="_blank" class="flex items-center justify-between p-3 rounded-xl hover:bg-turquoise-500/15 transition">
-          <div class="flex items-center gap-3">
-            <i data-lucide="${p.icon}" class="w-4 h-4 text-turquoise-400"></i>
-            <span class="font-bold text-sm">${p.title[currentLang]}</span>
-          </div>
-          <span class="text-xs text-[var(--text-muted)]">${p.cat[currentLang]}</span>
-        </a>
-      `).join('');
-      lucide.createIcons();
-    }
+    // Command Palette open & shortcuts
     document.getElementById('open-cmd').onclick = () => {
       document.getElementById('cmd-modal').classList.remove('hidden');
       document.getElementById('cmd-modal').classList.add('flex');
@@ -701,8 +786,7 @@
       }
     });
 
-    // Scroll Progress & Counters
-    
+    // Scroll Progress
     window.addEventListener('scroll', () => {
       const winScroll = document.documentElement.scrollTop;
       const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
@@ -722,20 +806,17 @@
     const group = new THREE.Group();
     scene.add(group);
 
-    // Wireframe Sphere
     const geo = new THREE.IcosahedronGeometry(7, 2);
     const mat = new THREE.MeshBasicMaterial({ color: 0x2dd4bf, wireframe: true, transparent: true, opacity: 0.16 });
     const sphere = new THREE.Mesh(geo, mat);
     group.add(sphere);
 
-    // Golden Orbital Ring
     const ringGeo = new THREE.TorusGeometry(9.8, 0.04, 16, 100);
     const ringMat = new THREE.MeshBasicMaterial({ color: 0xd4af37, transparent: true, opacity: 0.35 });
     const ring = new THREE.Mesh(ringGeo, ringMat);
     ring.rotation.x = Math.PI / 2.3;
     group.add(ring);
 
-    // Particles
     const pGeo = new THREE.BufferGeometry();
     const pCount = 260;
     const pos = new Float32Array(pCount * 3);
@@ -770,128 +851,169 @@
       camera.updateProjectionMatrix();
       renderer.setSize(window.innerWidth, window.innerHeight);
     });
-
-    // Init moved to enhancements script
   </script>
-<script>
-/* ===== Enhancements v3 ===== */
-Object.assign(i18n.ar, {
-  guide_q: 'ما دورك؟ سأرشدك للمنصة الأنسب', back: 'رجوع', empty: 'لا توجد منصات مطابقة لبحثك',
-  j_title: 'رحلتك الأكاديمية', j_sub: 'استكشف المنصات الأربع بالترتيب وأكمل رحلة التعلم والتقويم والأثر', j_reset: 'إعادة الرحلة',
-  j_step: 'المحطة', j_start: 'ابدأ رحلتك بزيارة أول منصة', j_prog: 'أحسنت! أنجزت {n} من 4 محطات', j_done: 'مبارك! أكملت الرحلة الأكاديمية كاملة',
-  st_checking: 'جارٍ الفحص', st_online: 'متاحة الآن', st_offline: 'غير متاحة حالياً',
-  fav_add: 'تثبيت في المفضلة', fav_remove: 'إزالة من المفضلة',
-  cmd_theme: 'تبديل الوضع الليلي/النهاري', cmd_lang: 'تغيير اللغة'
-});
-Object.assign(i18n.en, {
-  guide_q: 'What is your role? I will suggest the best platform', back: 'Back', empty: 'No platforms match your search',
-  j_title: 'Your Academic Journey', j_sub: 'Explore all four platforms in order and complete the learning, assessment and impact journey', j_reset: 'Restart journey',
-  j_step: 'Stop', j_start: 'Start your journey by visiting the first platform', j_prog: 'Great! You completed {n} of 4 stops', j_done: 'Congratulations! You completed the full academic journey',
-  st_checking: 'Checking', st_online: 'Online', st_offline: 'Currently unreachable',
-  fav_add: 'Pin to favorites', fav_remove: 'Remove from favorites',
-  cmd_theme: 'Toggle dark/light mode', cmd_lang: 'Switch language'
-});
-const t = k => i18n[currentLang][k] || k;
-const $ = id => document.getElementById(id);
-const store = {
-  get(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch (e) { return d; } },
-  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
-};
-let visited = store.get('ap_visited', []), favs = store.get('ap_favs', []);
 
-/* Toast + safe copy */
-function showToast(msg) {
-  const el = $('toast'); $('toast-msg').textContent = msg;
-  el.classList.remove('hidden'); el.classList.add('flex');
-  clearTimeout(showToast.tm);
-  showToast.tm = setTimeout(() => { el.classList.add('hidden'); el.classList.remove('flex'); }, 2600);
-}
-function copyText(text) {
-  const fallback = () => { const a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); } catch (e) {} a.remove(); showToast(t('copied')); };
-  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(() => showToast(t('copied')), fallback);
-  else fallback();
-}
+  <script>
+    /* ===== Enhancements v4 (RAWAFED) ===== */
+    Object.assign(i18n.ar, {
+      guide_q: 'ما دورك؟ سأرشدك للرافد الأنسب',
+      back: 'رجوع',
+      empty: 'لا توجد منصات مطابقة لبحثك',
+      st_checking: 'جارٍ الفحص',
+      st_online: 'متاحة الآن',
+      st_offline: 'غير متاحة حالياً',
+      fav_add: 'تثبيت في المفضلة',
+      fav_remove: 'إزالة من المفضلة',
+      cmd_theme: 'تبديل الوضع الليلي/النهاري',
+      cmd_lang: 'تغيير اللغة'
+    });
+    Object.assign(i18n.en, {
+      guide_q: 'What is your role? I will suggest the best platform',
+      back: 'Back',
+      empty: 'No platforms match your search',
+      st_checking: 'Checking',
+      st_online: 'Online',
+      st_offline: 'Currently unreachable',
+      fav_add: 'Pin to favorites',
+      fav_remove: 'Remove from favorites',
+      cmd_theme: 'Toggle dark/light mode',
+      cmd_lang: 'Switch language'
+    });
 
-/* Real availability check (no-cors ping) */
-const stat = {};
-function statusHTML(id) {
-  const s = stat[id] || 'checking';
-  const dot = { online: 'bg-emerald-500', offline: 'bg-red-500', checking: 'bg-amber-400' }[s];
-  const tc = { online: 'text-emerald-500', offline: 'text-red-500', checking: 'text-amber-500' }[s];
-  return `<span class="relative w-1.5 h-1.5 rounded-full ${dot} ${s === 'online' ? 'status-dot' : ''}"></span><span class="${tc}">${t('st_' + s)}</span>`;
-}
-function paintStatus() { document.querySelectorAll('[data-status]').forEach(el => el.innerHTML = statusHTML(el.dataset.status)); }
-async function ping(p) {
-  const c = new AbortController(), tm = setTimeout(() => c.abort(), 8000);
-  try { await fetch(p.url, { mode: 'no-cors', cache: 'no-store', signal: c.signal }); stat[p.id] = 'online'; }
-  catch (e) { stat[p.id] = 'offline'; }
-  clearTimeout(tm); paintStatus();
-}
+    const t = k => i18n[currentLang][k] || k;
+    const $ = id => document.getElementById(id);
+    const store = {
+      get(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch (e) { return d; } },
+      set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+    };
 
-/* Favorites */
-function toggleFav(id) {
-  favs = favs.includes(id) ? favs.filter(x => x !== id) : [...favs, id];
-  store.set('ap_favs', favs); renderPlatforms(); paintStatus();
-}
+    let visited = store.get('rawafed_visited', []);
+    let favs = store.get('rawafed_favs', []);
 
-/* Role-based smart guide */
-const roles = [
-  { ic: '🎓', ar: 'طالب', en: 'Student', ids: ['01', '02'], why: { ar: 'ادخل اختبارك الإلكتروني الآمن، أو سجّل إجابتك الشفهية في الوقت المناسب لك.', en: 'Take your secure e-exam or record your oral answer whenever suits you.' } },
-  { ic: '👨‍🏫', ar: 'عضو هيئة تدريس', en: 'Faculty member', ids: ['01', '02', '03'], why: { ar: 'أنشئ اختباراتك، وقيّم الإجابات الشفهية، ثم قِس أثر مقررك.', en: 'Build exams, assess oral answers, then measure your course impact.' } },
-  { ic: '📈', ar: 'مسؤول جودة', en: 'Quality officer', ids: ['03', '01'], why: { ar: 'ابدأ بمؤشرات الأثر، ثم راجع نتائج التقويم.', en: 'Start with impact indicators, then review assessment results.' } },
-  { ic: '🔬', ar: 'باحث', en: 'Researcher', ids: ['04', '03'], why: { ar: 'اطّلع على الإنتاج البحثي، واستفد من أدوات قياس الأثر في دراستك.', en: 'Browse the research output and use impact tools in your study.' } }
-];
-let gRole = null;
-function pickRole(i) { gRole = i; renderGuide(); }
-function renderGuide() {
-  const b = $('guide-body');
-  if (gRole === null) { b.innerHTML = roles.map((r, i) => `<button onclick="pickRole(${i})" class="w-full text-start p-2.5 rounded-xl border border-[var(--border-color)] hover:border-turquoise-400 transition">${r.ic} ${r[currentLang]}</button>`).join(''); return; }
-  const r = roles[gRole];
-  b.innerHTML = `<p class="text-xs leading-relaxed font-medium">${r.why[currentLang]}</p>` + r.ids.map(id => {
-    const p = platformsData.find(x => x.id === id);
-    return `<a href="${p.url}" target="_blank" rel="noopener" data-pid="${id}" class="flex items-center justify-between p-2.5 rounded-xl bg-turquoise-500/15 border border-turquoise-500/30 hover:bg-turquoise-500/25 transition"><span>${p.title[currentLang]}</span><i data-lucide="external-link" class="w-4 h-4"></i></a>`;
-  }).join('') + `<button onclick="pickRole(null)" class="text-[11px] text-[var(--text-muted)] hover:text-turquoise-400">← ${t('back')}</button>`;
-  lucide.createIcons();
-}
+    document.addEventListener('click', e => {
+      const link = e.target.closest('a[data-pid]');
+      if (!link) return;
+      const pid = link.dataset.pid;
+      if (!visited.includes(pid)) {
+        visited = [...visited, pid];
+        store.set('rawafed_visited', visited);
+        renderPlatforms();
+        paintStatus();
+      }
+    });
 
-/* Command palette: platforms + actions + keyboard navigation */
-let cmdIdx = 0, cmdItems = [], lastQ = null;
-function renderCmd(q = '') {
-  q = q.toLowerCase(); if (q !== lastQ) { cmdIdx = 0; lastQ = q; }
-  const acts = [
-    { ic: 'palette', l: t('cmd_theme'), act: 'theme' }, { ic: 'languages', l: t('cmd_lang'), act: 'lang' }, { ic: 'award', l: t('timeline_title'), act: 'awards' }
-  ];
-  cmdItems = [...platformsData.map(p => ({ ic: p.icon, l: p.title[currentLang], s: p.cat[currentLang], href: p.url, pid: p.id })), ...acts].filter(i => i.l.toLowerCase().includes(q));
-  cmdIdx = Math.min(cmdIdx, Math.max(cmdItems.length - 1, 0));
-  $('cmd-results').innerHTML = cmdItems.map((i, n) => `<a href="${i.href || '#'}" ${i.href ? 'target="_blank" rel="noopener"' : ''} ${i.pid ? `data-pid="${i.pid}"` : `data-act="${i.act}"`} class="flex items-center justify-between p-3 rounded-xl transition ${n === cmdIdx ? 'bg-turquoise-500/20' : 'hover:bg-turquoise-500/10'}"><div class="flex items-center gap-3"><i data-lucide="${i.ic}" class="w-4 h-4 text-turquoise-400"></i><span class="font-bold text-sm">${i.l}</span></div><span class="text-xs text-[var(--text-muted)]">${i.s || ''}</span></a>`).join('');
-  lucide.createIcons();
-}
-$('cmd-input').addEventListener('keydown', e => {
-  const n = cmdItems.length;
-  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (n) { cmdIdx = (cmdIdx + (e.key === 'ArrowDown' ? 1 : -1) + n) % n; renderCmd(e.target.value); } }
-  if (e.key === 'Enter') { const el = $('cmd-results').children[cmdIdx]; if (el) el.click(); }
-});
-$('cmd-results').addEventListener('click', e => {
-  const a = e.target.closest('[data-act]'); if (!a) return;
-  e.preventDefault(); closeModal('cmd-modal');
-  const act = a.dataset.act;
-  if (act === 'theme') $('theme-toggle').click();
-  if (act === 'lang') $('lang-toggle').click();
-  if (act === 'awards') { $('timeline').scrollIntoView(); if ($('timeline-content').classList.contains('hidden')) $('timeline-toggle').click(); }
-});
-$('open-cmd').addEventListener('click', () => { $('cmd-input').value = ''; lastQ = null; renderCmd(); });
+    function showToast(msg) {
+      const el = $('toast');
+      $('toast-msg').textContent = msg;
+      el.classList.remove('hidden');
+      el.classList.add('flex');
+      clearTimeout(showToast.tm);
+      showToast.tm = setTimeout(() => { el.classList.add('hidden'); el.classList.remove('flex'); }, 2600);
+    }
 
-/* Persist theme & language */
-const themeBtn = $('theme-toggle'), oldTheme = themeBtn.onclick;
-themeBtn.onclick = () => { oldTheme(); store.set('ap_theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); };
-if (store.get('ap_theme', 'dark') === 'light') document.documentElement.classList.remove('dark');
-const langBtn = $('lang-toggle'), oldLang = langBtn.onclick;
-langBtn.onclick = () => { oldLang(); store.set('ap_lang', currentLang); renderGuide(); paintStatus(); };
+    function copyText(text) {
+      const fallback = () => {
+        const a = document.createElement('textarea');
+        a.value = text;
+        document.body.appendChild(a);
+        a.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        a.remove();
+        showToast(t('copied'));
+      };
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(() => showToast(t('copied')), fallback);
+      else fallback();
+    }
 
-/* Init */
-if (store.get('ap_lang', 'ar') === 'en') langBtn.click(); else { renderFilters(); renderPlatforms(); renderGuide(); }
-platformsData.forEach(ping);
-lucide.createIcons();
-</script>
+    const stat = {};
+    function statusHTML(id) {
+      const s = stat[id] || 'checking';
+      const dot = { online: 'bg-emerald-500', offline: 'bg-red-500', checking: 'bg-amber-400' }[s];
+      const tc = { online: 'text-emerald-500', offline: 'text-red-500', checking: 'text-amber-500' }[s];
+      return `<span class="relative w-1.5 h-1.5 rounded-full ${dot} ${s === 'online' ? 'status-dot' : ''}"></span><span class="${tc}">${t('st_' + s)}</span>`;
+    }
+    function paintStatus() {
+      document.querySelectorAll('[data-status]').forEach(el => { el.innerHTML = statusHTML(el.dataset.status); });
+    }
+    async function ping(p) {
+      const c = new AbortController(), tm = setTimeout(() => c.abort(), 8000);
+      try { await fetch(p.url, { mode: 'no-cors', cache: 'no-store', signal: c.signal }); stat[p.id] = 'online'; }
+      catch (e) { stat[p.id] = 'offline'; }
+      clearTimeout(tm);
+      paintStatus();
+    }
+
+    function toggleFav(id) {
+      favs = favs.includes(id) ? favs.filter(x => x !== id) : [...favs, id];
+      store.set('rawafed_favs', favs);
+      renderPlatforms();
+      paintStatus();
+    }
+
+    const roles = [
+      { ic: '🎓', ar: 'طالب', en: 'Student', ids: ['01', '02'], why: { ar: 'ادخل اختبارك الإلكتروني الآمن، أو سجّل إجابتك الشفهية في الوقت المناسب لك.', en: 'Take your secure e-exam or record your oral answer whenever suits you.' } },
+      { ic: '👨‍🏫', ar: 'عضو هيئة تدريس', en: 'Faculty member', ids: ['01', '02', '03'], why: { ar: 'أنشئ اختباراتك، وقيّم الإجابات الشفهية، ثم قِس أثر مقررك.', en: 'Build exams, assess oral answers, then measure your course impact.' } },
+      { ic: '📈', ar: 'مسؤول جودة', en: 'Quality officer', ids: ['03', '01'], why: { ar: 'ابدأ بمؤشرات الأثر، ثم راجع نتائج التقويم.', en: 'Start with impact indicators, then review assessment results.' } },
+      { ic: '🔬', ar: 'باحث', en: 'Researcher', ids: ['04', '03'], why: { ar: 'اطّلع على الإنتاج البحثي، واستفد من أدوات قياس الأثر في دراستك.', en: 'Browse the research output and use impact tools in your study.' } }
+    ];
+    let gRole = null;
+    function pickRole(i) { gRole = i; renderGuide(); }
+    function renderGuide() {
+      const b = $('guide-body');
+      if (gRole === null) {
+        b.innerHTML = roles.map((r, i) => `<button onclick="pickRole(${i})" class="w-full text-start p-2.5 rounded-xl border border-[var(--border-color)] hover:border-turquoise-400 transition">${r.ic} ${r[currentLang]}</button>`).join('');
+        return;
+      }
+      const r = roles[gRole];
+      b.innerHTML = `<p class="text-xs leading-relaxed font-medium">${r.why[currentLang]}</p>` + r.ids.map(id => {
+        const p = platformsData.find(x => x.id === id);
+        return `<a href="${p.url}" target="_blank" rel="noopener" data-pid="${id}" class="flex items-center justify-between p-2.5 rounded-xl bg-turquoise-500/15 border border-turquoise-500/30 hover:bg-turquoise-500/25 transition"><span>${p.title[currentLang]}</span><i data-lucide="external-link" class="w-4 h-4"></i></a>`;
+      }).join('') + `<button onclick="pickRole(null)" class="text-[11px] text-[var(--text-muted)] hover:text-turquoise-400">← ${t('back')}</button>`;
+      lucide.createIcons();
+    }
+
+    let cmdIdx = 0, cmdItems = [], lastQ = null;
+    function renderCmd(q = '') {
+      q = q.toLowerCase();
+      if (q !== lastQ) { cmdIdx = 0; lastQ = q; }
+      const acts = [
+        { ic: 'palette', l: t('cmd_theme'), act: 'theme' },
+        { ic: 'languages', l: t('cmd_lang'), act: 'lang' },
+        { ic: 'award', l: t('timeline_title'), act: 'awards' }
+      ];
+      cmdItems = [...platformsData.map(p => ({ ic: p.icon, l: p.title[currentLang], s: p.cat[currentLang], href: p.url, pid: p.id })), ...acts].filter(i => i.l.toLowerCase().includes(q));
+      cmdIdx = Math.min(cmdIdx, Math.max(cmdItems.length - 1, 0));
+      $('cmd-results').innerHTML = cmdItems.map((i, n) => `<a href="${i.href || '#'}" ${i.href ? 'target="_blank" rel="noopener"' : ''} ${i.pid ? `data-pid="${i.pid}"` : `data-act="${i.act}"`} class="flex items-center justify-between p-3 rounded-xl transition ${n === cmdIdx ? 'bg-turquoise-500/20' : 'hover:bg-turquoise-500/10'}"><div class="flex items-center gap-3"><i data-lucide="${i.ic}" class="w-4 h-4 text-turquoise-400"></i><span class="font-bold text-sm">${i.l}</span></div><span class="text-xs text-[var(--text-muted)]">${i.s || ''}</span></a>`).join('');
+      lucide.createIcons();
+    }
+    $('cmd-input').addEventListener('keydown', e => {
+      const n = cmdItems.length;
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (n) { cmdIdx = (cmdIdx + (e.key === 'ArrowDown' ? 1 : -1) + n) % n; renderCmd(e.target.value); } }
+      if (e.key === 'Enter') { const el = $('cmd-results').children[cmdIdx]; if (el) el.click(); }
+    });
+    $('cmd-results').addEventListener('click', e => {
+      const a = e.target.closest('[data-act]');
+      if (!a) return;
+      e.preventDefault();
+      closeModal('cmd-modal');
+      const act = a.dataset.act;
+      if (act === 'theme') $('theme-toggle').click();
+      if (act === 'lang') $('lang-toggle').click();
+      if (act === 'awards') { $('timeline').scrollIntoView(); if ($('timeline-content').classList.contains('hidden')) $('timeline-toggle').click(); }
+    });
+    $('open-cmd').addEventListener('click', () => { $('cmd-input').value = ''; lastQ = null; renderCmd(); });
+
+    const themeBtn = $('theme-toggle'), oldTheme = themeBtn.onclick;
+    themeBtn.onclick = () => { oldTheme(); store.set('rawafed_theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); };
+    if (store.get('rawafed_theme', 'dark') === 'light') document.documentElement.classList.remove('dark');
+
+    const langBtn = $('lang-toggle'), oldLang = langBtn.onclick;
+    langBtn.onclick = () => { oldLang(); store.set('rawafed_lang', currentLang); renderGuide(); paintStatus(); };
+
+    if (store.get('rawafed_lang', 'ar') === 'en') langBtn.click();
+    else { renderFilters(); renderPlatforms(); renderGuide(); }
+    platformsData.forEach(ping);
+    lucide.createIcons();
+  </script>
 </body>
 </html>
